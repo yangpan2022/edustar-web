@@ -1,0 +1,802 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Contact Us - EDU STAR">
+  <!-- Hero Section -->
+  <section class="contact-hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">Contact EDU STAR</h1>
+        <p class="hero-subtitle">Get in Touch with Our Team</p>
+        <p class="hero-description">
+          Ready to start your academic journey? Contact us today to learn more about our 
+          courses and book a trial lesson.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trial Lesson Section -->
+  <section class="trial-section section-padding">
+    <div class="container">
+      <div class="trial-content">
+        <div class="trial-text">
+          <h2 class="section-title">BOOK A TRIAL LESSON</h2>
+          <p class="trial-description">
+            Experience our personalized education with a trial lesson. Explore how Edu Star, 
+            an MOE-registered center, can help you excel in IB, A-Level, or secure admission 
+            to your dream university. Tailored teaching for every student's success. Book your 
+            trial today and start your journey to academic excellence!
+          </p>
+          <div class="trial-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Free trial lesson</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Personalized assessment</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Expert teacher consultation</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Customized learning plan</span>
+            </div>
+          </div>
+          <div class="trial-cta">
+            <a href="#contact-form" class="btn btn-primary btn-large">Book a Trial Lesson Now</a>
+          </div>
+        </div>
+        <div class="trial-image">
+          <img src="/images/homePic1.webp" alt="Trial Lesson" class="trial-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Methods Section -->
+  <section class="contact-methods section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-description">
+          Choose your preferred way to contact us. We're here to help you succeed.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <h3>Phone</h3>
+          <p>Call us directly for immediate assistance</p>
+          <a href="tel:+6588582378" class="contact-link">+65 8858 2378</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>Send us a message on WhatsApp</p>
+          <a href="https://wa.me/6588582378" class="contact-link">+65 8858 2378</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email</h3>
+          <p>Send us an email with your questions</p>
+          <a href="mailto:info@edustarcorp.com" class="contact-link">info@edustarcorp.com</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>Location</h3>
+          <p>Visit us at our Singapore center</p>
+          <span class="contact-link">Singapore</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="contact-form-section section-padding" id="contact-form">
+    <div class="container">
+      <div class="form-content">
+        <div class="form-text">
+          <h2 class="section-title">Send Us a Message</h2>
+          <p class="form-description">
+            Fill out the form below and we'll get back to you within 24 hours. 
+            We're excited to help you start your academic journey!
+          </p>
+          <div class="form-features">
+            <div class="feature-item">
+              <i class="fas fa-clock"></i>
+              <span>Quick response within 24 hours</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-user-check"></i>
+              <span>Personal consultation</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-gift"></i>
+              <span>Free trial lesson offer</span>
+            </div>
+          </div>
+        </div>
+        <div class="form-container">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-group">
+              <label for="student-level">Student Level</label>
+              <select id="student-level" name="student-level">
+                <option value="">Select Level</option>
+                <option value="primary">Primary School</option>
+                <option value="secondary">Secondary School</option>
+                <option value="jc">Junior College</option>
+                <option value="ib">IB Programme</option>
+                <option value="alevel">A-Level</option>
+                <option value="university">University</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="course-interest">Course Interest</label>
+              <select id="course-interest" name="course-interest">
+                <option value="">Select Course</option>
+                <option value="ib">IB Preparation</option>
+                <option value="alevel">A-Level Mastery</option>
+                <option value="university">University Admissions</option>
+                <option value="writing">Critical Writing</option>
+                <option value="current-affairs">Current Affairs</option>
+                <option value="olevel">O-Level Preparation</option>
+                <option value="aeis">AEIS Preparation</option>
+                <option value="psle">PSLE Support</option>
+                <option value="ap">AP Courses</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us about your academic goals and how we can help you..."></textarea>
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="trial-lesson" name="trial-lesson">
+                <span class="checkmark"></span>
+                I would like to book a free trial lesson
+              </label>
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <span class="checkmark"></span>
+                Subscribe to our newsletter for updates and tips
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-large form-submit">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-description">
+          Find answers to common questions about our courses and services.
+        </p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How do I book a trial lesson?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can book a trial lesson by filling out our contact form above, calling us at +65 8858 2378, or sending us a WhatsApp message. We'll schedule a convenient time for you.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What subjects do you offer?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We offer comprehensive tutoring in IB, A-Level, O-Level, AEIS, PSLE, and AP courses. We also provide specialized support in critical writing, current affairs, and university admissions guidance.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Are you MOE registered?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, EDU STAR is a Ministry of Education (MOE) registered education centre, ensuring high standards and quality in education.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Do you offer online classes?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, we offer both in-person and online classes to accommodate different learning preferences and schedules.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What is your success rate?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We maintain a 95% success rate with our students achieving their academic goals and gaining admission to their preferred universities.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How experienced are your teachers?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Our team consists of 50+ expert teachers with extensive experience in their respective subjects and proven track records of student success.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Start Your Academic Journey?</h2>
+        <p class="cta-description">
+          Don't wait! Book your free trial lesson today and experience the EDU STAR difference. 
+          Our expert teachers are ready to help you achieve your academic goals.
+        </p>
+        <div class="cta-buttons">
+          <a href="#contact-form" class="btn btn-primary btn-large">Book Trial Lesson</a>
+          <a href="tel:+6588582378" class="btn btn-secondary btn-large">
+            <i class="fas fa-phone"></i> Call Now
+          </a>
+        </div>
+        <div class="contact-info">
+          <p class="contact-label">WECHAT/WHATSAPP</p>
+          <p class="contact-number">+65 8858 2378</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* Contact Hero Section */
+  .contact-hero {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    padding: 8rem 0 4rem;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    color: white;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #fbbf24;
+    margin-bottom: 2rem;
+    
+  }
+
+  .hero-description {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+    color: #64748b;
+  }
+
+  /* Trial Section */
+  .trial-section {
+    background: white;
+  }
+
+  .trial-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .trial-description {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 2rem;
+  }
+
+  .trial-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .feature-item i {
+    color: #10b981;
+    font-size: 1rem;
+  }
+
+  .feature-item span {
+    color: #374151;
+    font-weight: 500;
+  }
+
+  .trial-cta {
+    margin-top: 2rem;
+  }
+
+  .trial-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Contact Methods Section */
+  .contact-methods {
+    background: #f8fafc;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .section-description {
+    font-size: 1.125rem;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .contact-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+  }
+
+  .contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+
+  .contact-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+  }
+
+  .contact-icon i {
+    font-size: 1.5rem;
+    color: white;
+  }
+
+  .contact-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+  }
+
+  .contact-card p {
+    color: #64748b;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+
+  .contact-link {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.125rem;
+    transition: color 0.3s ease;
+  }
+
+  .contact-link:hover {
+    color: #1d4ed8;
+  }
+
+  /* Contact Form Section */
+  .contact-form-section {
+    background: white;
+  }
+
+  .form-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: flex-start;
+  }
+
+  .form-description {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 2rem;
+  }
+
+  .form-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .form-container {
+    background: #f8fafc;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  }
+
+  .checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+    color: #64748b;
+  }
+
+  .checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+  }
+
+  .form-submit {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  /* FAQ Section */
+  .faq-section {
+    background: #f8fafc;
+  }
+
+  .faq-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+  }
+
+  .faq-question {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .faq-question:hover {
+    background-color: #f8fafc;
+  }
+
+  .faq-question h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+  }
+
+  .faq-question i {
+    color: #64748b;
+    transition: transform 0.3s ease;
+  }
+
+  .faq-item.active .faq-question i {
+    transform: rotate(180deg);
+  }
+
+  .faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .faq-item.active .faq-answer {
+    padding: 0 1.5rem 1.5rem;
+    max-height: 200px;
+  }
+
+  .faq-answer p {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+  }
+
+  .cta-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    color: white;
+  }
+
+  .cta-description {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .contact-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2.5rem;
+    }
+
+    .trial-content,
+    .form-content {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cta-title {
+      font-size: 2rem;
+    }
+
+    .form-container {
+      padding: 1.5rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .contact-card {
+      padding: 1.5rem;
+    }
+
+    .form-container {
+      padding: 1rem;
+    }
+  }
+</style>
+
+<script>
+  // FAQ functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const faqItems = document.querySelectorAll('.faq-item');
+    
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      
+      question.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        
+        // Close all FAQ items
+        faqItems.forEach(faqItem => {
+          faqItem.classList.remove('active');
+        });
+        
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Form submission
+    const contactForm = document.getElementById('contactForm');
+    
+    contactForm?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Get form data
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData);
+      
+      // Simple validation
+      if (!data.name || !data.email || !data.message) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      
+      // Simulate form submission
+      const submitBtn = this.querySelector('.form-submit');
+      const originalText = submitBtn.innerHTML;
+      
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      submitBtn.disabled = true;
+      
+      setTimeout(() => {
+        alert('Thank you for your message! We will get back to you within 24 hours.');
+        this.reset();
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+      }, 2000);
+    });
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  });
+</script>

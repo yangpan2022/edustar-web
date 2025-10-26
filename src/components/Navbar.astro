@@ -1,0 +1,359 @@
+---
+// Navigation component
+---
+
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-content">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="/" class="logo-link">
+          <img src="/images/logo.webp" alt="EDU STAR" class="logo-img" />
+          <span class="logo-text">EDU STAR</span>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="nav-menu desktop-menu">
+        <a href="/" class="nav-link">Home</a>
+        <div class="nav-dropdown">
+          <a href="/about" class="nav-link dropdown-toggle">
+            About Us
+            <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="/about" class="dropdown-link">Our Story</a>
+            <a href="/about#partners" class="dropdown-link">Partners</a>
+            <a href="/about#team" class="dropdown-link">Our Team</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="/courses" class="nav-link dropdown-toggle">
+            Courses
+            <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="/courses#ib" class="dropdown-link">IB Preparation</a>
+            <a href="/courses#alevel" class="dropdown-link">A-Level Mastery</a>
+            <a href="/courses#university" class="dropdown-link">University Admissions</a>
+            <a href="/courses#writing" class="dropdown-link">Critical Writing</a>
+          </div>
+        </div>
+        <a href="/competitions" class="nav-link">Competitions</a>
+        <div class="nav-dropdown">
+          <a href="/questionbank" class="nav-link dropdown-toggle">
+            Questionbank
+            <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="/questionbank#ib" class="dropdown-link">IB Questions</a>
+            <a href="/questionbank#alevel" class="dropdown-link">A-Level Questions</a>
+            <a href="/questionbank#practice" class="dropdown-link">Practice Tests</a>
+          </div>
+        </div>
+        <a href="/contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/" class="mobile-nav-link">Home</a>
+      <div class="mobile-dropdown">
+        <button class="mobile-dropdown-toggle">
+          About Us <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-menu">
+          <a href="/about" class="mobile-dropdown-link">Our Story</a>
+          <a href="/about#partners" class="mobile-dropdown-link">Partners</a>
+          <a href="/about#team" class="mobile-dropdown-link">Our Team</a>
+        </div>
+      </div>
+      <div class="mobile-dropdown">
+        <button class="mobile-dropdown-toggle">
+          Courses <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-menu">
+          <a href="/courses#ib" class="mobile-dropdown-link">IB Preparation</a>
+          <a href="/courses#alevel" class="mobile-dropdown-link">A-Level Mastery</a>
+          <a href="/courses#university" class="mobile-dropdown-link">University Admissions</a>
+          <a href="/courses#writing" class="mobile-dropdown-link">Critical Writing</a>
+        </div>
+      </div>
+      <a href="/competitions" class="mobile-nav-link">Competitions</a>
+      <div class="mobile-dropdown">
+        <button class="mobile-dropdown-toggle">
+          Questionbank <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-menu">
+          <a href="/questionbank#ib" class="mobile-dropdown-link">IB Questions</a>
+          <a href="/questionbank#alevel" class="mobile-dropdown-link">A-Level Questions</a>
+          <a href="/questionbank#practice" class="mobile-dropdown-link">Practice Tests</a>
+        </div>
+      </div>
+      <a href="/contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: transparent;
+    backdrop-filter: none;
+    border-bottom: none;
+    z-index: 1000;
+    transition: all 0.3s ease;
+  }
+
+  .nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+  }
+
+  .logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #1e40af;
+    font-weight: 800;
+    font-size: 1.5rem;
+  }
+
+  .logo-img {
+    height: 40px;
+    width: auto;
+    margin-right: 0.5rem;
+  }
+
+  .logo-text {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .desktop-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .nav-link:hover {
+    color: #3b82f6;
+  }
+
+  .nav-dropdown {
+    position: relative;
+  }
+
+  .dropdown-toggle {
+    cursor: pointer;
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 0;
+    min-width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1001;
+  }
+
+  .nav-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .dropdown-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #374151;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+
+  .dropdown-link:hover {
+    background-color: #f3f4f6;
+    color: #3b82f6;
+  }
+
+  .mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+  }
+
+  .mobile-menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: #374151;
+    margin: 3px 0;
+    transition: 0.3s;
+    border-radius: 2px;
+  }
+
+  .mobile-menu {
+    display: none;
+    background: white;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+  }
+
+  .mobile-nav-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+
+  .mobile-nav-link:hover {
+    background-color: #f3f4f6;
+    color: #3b82f6;
+  }
+
+  .mobile-dropdown {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .mobile-dropdown-toggle {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: none;
+    border: none;
+    color: #374151;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background-color 0.3s ease;
+  }
+
+  .mobile-dropdown-toggle:hover {
+    background-color: #f3f4f6;
+    color: #3b82f6;
+  }
+
+  .mobile-dropdown-menu {
+    display: none;
+    background: #f9fafb;
+    padding: 0.5rem 0;
+  }
+
+  .mobile-dropdown-menu.active {
+    display: block;
+  }
+
+  .mobile-dropdown-link {
+    display: block;
+    padding: 0.5rem 2rem;
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .mobile-dropdown-link:hover {
+    color: #3b82f6;
+  }
+
+  /* Mobile styles */
+  @media (max-width: 768px) {
+    .desktop-menu {
+      display: none;
+    }
+
+    .mobile-menu-btn {
+      display: flex;
+    }
+
+    .mobile-menu.active {
+      display: block;
+    }
+  }
+
+  /* Mobile menu button animation */
+  .mobile-menu-btn.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+  }
+
+  .mobile-menu-btn.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .mobile-menu-btn.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+  }
+</style>
+
+<script>
+  // Mobile menu functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileDropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+
+    // Toggle mobile menu
+    mobileMenuBtn?.addEventListener('click', function() {
+      mobileMenuBtn.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+    });
+
+    // Toggle mobile dropdowns
+    mobileDropdownToggles.forEach(toggle => {
+      toggle.addEventListener('click', function() {
+        const dropdownMenu = this.nextElementSibling;
+        dropdownMenu.classList.toggle('active');
+        
+        // Rotate chevron icon
+        const chevron = this.querySelector('i');
+        chevron.style.transform = dropdownMenu.classList.contains('active') 
+          ? 'rotate(180deg)' 
+          : 'rotate(0deg)';
+      });
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(e) {
+      if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+        mobileMenuBtn.classList.remove('active');
+        mobileMenu.classList.remove('active');
+      }
+    });
+  });
+</script>
